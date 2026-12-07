@@ -1,0 +1,24 @@
+# See https://help.github.com/articles/ignoring-files/
+
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.pyc
+
+.env
+backend/.env
+frontend/.env.local
+frontend/.env
+
+.DS_Store
+*.log
+.vercel
+*.tsbuildinfo
